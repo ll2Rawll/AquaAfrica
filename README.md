@@ -11,7 +11,7 @@
 
 ## Implementation and deployment
 
-The complete static app lives in `docs/`. Serve it locally with `python3 -m http.server 8000 --directory docs`. On GitHub Pages, publish `/docs` from `main`. Relative links support the repository subpath. Changes to the published branch deploy automatically.
+The complete static app lives in `docs/`. Serve it locally with `python3 -m http.server 8000 --directory docs`. GitHub Pages serves the root of the `gh-pages` branch. After editing `docs/` on `main`, copy its contents (including `.nojekyll`) to the root of `gh-pages` and push the release. Changes to the publishing branch deploy automatically. Relative links support the repository subpath.
 
 `index.html` contains navigation, directory and approach sections. `app.js` holds program summaries, filters, direct giving links and device-local bookmarks. `style.css` controls the responsive layout. Self-hosted images, font and photo credits travel with the site. The app has no account, analytics or payment backend.
 
