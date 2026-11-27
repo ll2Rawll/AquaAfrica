@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AquaAfrica | Clean water, closer to home</title>
+<meta name="description" content="Explore and support clean water programs in African communities.">
+<meta name="theme-color" content="#fafbf9"><link rel="icon" href="assets/drop.svg"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#programs">Skip to programs</a>
+<header class="top wrap"><a class="brand" href="./" aria-label="AquaAfrica home"><img width="34" height="39" src="assets/drop.svg" alt="">Aqua<span>Africa</span></a>
+<nav aria-label="Main navigation"><a href="#programs">Programs</a><a href="#approach">Our approach</a><button class="saved-nav" data-open="saved"><i data-icon="bookmark"></i>Saved<span id="saved-count"></span></button></nav>
+<button class="btn give" data-open="give"><i data-icon="drop"></i>Give water</button></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-copy"><div class="kicker hero-kicker"><span></span>Clean water access</div>
+<h1 id="hero-title">Clean water.<br>Closer to home.</h1>
+<p>Discover local water programs and support the people bringing safe water to communities across Africa.</p>
+<a class="btn explore" href="#programs"><i data-icon="compass"></i>Explore programs</a></div>
+<span class="caption"><i data-icon="pin"></i> Balga, Burkina Faso</span>
+</section>
+<section id="programs" class="directory">
+<div class="kicker"><span></span>Program directory</div>
+<div class="section-head"><div><h2>Explore water programs</h2><p>Find a country program to learn about and support.</p></div>
+<label class="filter"><i data-icon="sliders"></i><select aria-label="Filter programs by country" id="country"><option value="">All countries</option><option>Malawi</option><option>Rwanda</option><option>Uganda</option></select><i data-icon="chevron"></i></label></div>
+<div id="cards" class="grid"></div><p id="filter-status" class="sr" role="status"></p>
+<noscript><p>Visit the country programs at Water For People directly.</p><a href="https://www.waterforpeople.org/uganda/">Uganda</a> · <a href="https://www.waterforpeople.org/rwanda/">Rwanda</a> · <a href="https://www.waterforpeople.org/malawi/">Malawi</a></noscript>
+</section>
+<section id="approach" class="approach"><div><div class="kicker"><span></span>Our approach</div><h2>From interest to action.</h2></div><div class="steps"><h3>Find a program</h3><p>Explore how communities and water operators manage the water systems they rely on.</p><h3>Give directly</h3><p>Follow the organization’s official giving link. The organization handles your gift, issues your receipt, and explains how funds are used.</p><h3>Follow the work</h3><p>Save programs on this device and return to the source for updates.</p></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="./"><img width="26" height="32" src="assets/drop.svg" alt="">Aqua<span>Africa</span></a><span>Independent water program directory</span><a href="credits.html">Photo credits</a></footer>
+<dialog id="panel"><div class="dialog-body"><button class="close" aria-label="Close dialog"><i data-icon="x"></i></button><div id="panel-content"></div></div></dialog>
+<div id="toast" class="toast" role="status"></div>
+</body></html>
